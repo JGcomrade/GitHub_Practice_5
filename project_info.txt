@@ -1,0 +1,5 @@
+Project: GitHub Practice 5
+
+This repository demonstrates the basic
+functionalities of GitHub, including
+branches, commits and file management.

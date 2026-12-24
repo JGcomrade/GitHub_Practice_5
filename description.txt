@@ -1,0 +1,5 @@
+Practical work 5
+Repository organization using GitHub.
+
+The purpose of this project is to practice
+creating repositories, branches and commits.

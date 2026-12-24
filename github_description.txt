@@ -1,0 +1,6 @@
+GitHub is a web service for hosting IT projects
+and supporting collaborative software development.
+
+It is based on the Git version control system.
+GitHub allows developers to store projects,
+track changes and work together.
